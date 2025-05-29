@@ -4,7 +4,7 @@
   
 ## [Jugador (Ranger)](https://github.com/MMAndresC/PMDM-Game/wiki/Jugador-(Ranger))
   
-## Power ups 
+## [Power up](https://github.com/MMAndresC/PMDM-Game/wiki/Powerup)
   
 ## [Enemigos](https://github.com/MMAndresC/PMDM-Game/wiki/Enemigos)
      
