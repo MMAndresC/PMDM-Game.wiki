@@ -1,6 +1,8 @@
 # [Inicio](https://github.com/MMAndresC/PMDM-Game/wiki/)
   
-## [Controles](https://github.com/MMAndresC/PMDM-Game/wiki/Controles)
+## [Controles](https://github.com/MMAndresC/PMDM-Game/wiki/Controles)  
+  
+## Jugador (Ranger)
   
 ## UI del jugador  
   
