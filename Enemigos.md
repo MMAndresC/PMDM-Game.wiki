@@ -15,24 +15,24 @@ Se desplaza de un lado a otro de la pantalla en grupos de diez.
   
 Su objetivo es autodestruirse contra el jugador, lo perseguirá hasta ser destruido.  
   
-Escuadrón de fighters  
+## Escuadrón de fighters  
   
 ![Enemy-Fighter-Idle](https://github.com/user-attachments/assets/026157ed-d30f-4cf0-8c3d-6b1df03f3714)
   
 Van en grupos de tres, el fighter central siempre se mantendrá en la coordenada x del jugador y aunque alguno de ellos sea destruido, mantendrán la formación.  
 Los tres disparan simultáneamente contra el jugador.  
   
-Torreta  
+## Torreta  
    
 Permanecen estáticas mientras lanzan misiles dirigidos contra el jugador, los misiles son los proyectiles del juego que mas daño causan al jugador.  
   
-Fragata  
+## Fragata  
   
 ![Frigate-Base](https://github.com/user-attachments/assets/c2345efd-1cd9-4513-9206-c234af8dc331)
   
 La fragata es más lenta y pesada, carga un rayo que lanza contra el jugador, el rayo queda suspendido unos segundos lo que provoca que cualquier impacto que tenga el jugador con el provocara daños y es el único ataque que no desaparece después de colisionar con el jugador.  
   
-Dreadnought  
+## Dreadnought  
   
 ![Dreadnought-body1](https://github.com/user-attachments/assets/60a06f98-bb56-45ea-bf53-65b540917143)
  
