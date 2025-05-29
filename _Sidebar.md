@@ -4,6 +4,6 @@
   
 ## UI del jugador  
   
-## Enemigos  
+## [Enemigos](https://github.com/MMAndresC/PMDM-Game/wiki/Enemigos)
      
 ## Niveles
