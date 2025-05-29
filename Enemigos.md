@@ -24,6 +24,9 @@ Los tres disparan simultáneamente contra el jugador.
   
 ## Torreta  
    
+![gunTurret](https://github.com/user-attachments/assets/ad1dbe6c-62a0-4b46-88b6-b4dfa430691d)
+
+
 Permanecen estáticas mientras lanzan misiles dirigidos contra el jugador, los misiles son los proyectiles del juego que mas daño causan al jugador.  
   
 ## Fragata  
