@@ -15,10 +15,14 @@ Tanto los golpes de proyectiles como las colisiones contra enemigos le darán un
   
 ---  
 En el caso que tenga un escudo activo, este aparecerá alrededor:  
-![Shield11](https://github.com/user-attachments/assets/6ed4aff8-7d0e-48e1-a5b8-b8462cba2c55)  
+![Shield11](https://github.com/user-attachments/assets/6ed4aff8-7d0e-48e1-a5b8-b8462cba2c55)![rangershielded](https://github.com/user-attachments/assets/eecffcc1-c8c0-44f9-b354-41d9aaa8f694)
+
+
 La barra de vida del personaje cambiara al color azul para señalizar la vida del escudo, durante el tiempo que este activo absorberá todo el daño que se le infrinja al jugador.  
   
-La UI del jugador:  
+![shieldB](https://github.com/user-attachments/assets/0f7c9d59-fc44-4905-892d-36d5bf56b643)
+
+## La UI del jugador:  
   
 ![gameScreen](https://github.com/user-attachments/assets/af5a4713-1a76-4ea0-8e12-9a4818c7fa3d)
 
