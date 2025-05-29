@@ -1,4 +1,4 @@
-## Controles  
+## [Controles](https://github.com/MMAndresC/PMDM-Game/wiki/Controles)
   
 ## UI del jugador  
   
