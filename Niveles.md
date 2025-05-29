@@ -1,5 +1,7 @@
 # Niveles  
   
+Un nivel terminara cuando todos los enemigos sean destruidos o ya no aparezcan en pantalla.  
+
 El juego está diseñado para que se puedan añadir nuevos modelos siguiendo está estructura JSON: 
   
 `{
